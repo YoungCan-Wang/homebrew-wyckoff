@@ -3,8 +3,8 @@ class Wyckoff < Formula
 
   desc "Wyckoff method quantitative analysis agent for A-shares"
   homepage "https://github.com/YoungCan-Wang/Wyckoff-Analysis"
-  url "https://files.pythonhosted.org/packages/source/y/youngcan-wyckoff-analysis/youngcan_wyckoff_analysis-0.9.494.tar.gz"
-  sha256 "b9171c43d049cc2c7a2e8fc300aa2c6e6dc3447063b2ff2fd3b7b4d27d3dd544"
+  url "https://files.pythonhosted.org/packages/source/y/youngcan-wyckoff-analysis/youngcan_wyckoff_analysis-0.9.498.tar.gz"
+  sha256 "e39c4fbbd4ab674fec739126dfffcead9136111192e40fda94229e16b8ca4853"
   license "AGPL-3.0-only"
 
   depends_on "python@3.11"
